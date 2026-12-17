@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff8ed">
+<meta name="description" content="صندوق السعادة - دباديب وهدايا لكل المناسبات. بنوصل البهجة لكل مكان في مصر.">
+<link rel="icon" type="image/webp" href="assets/logo.webp">
+<title>صندوق السعادة | JOY BOX</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=DM+Sans:wght@500;700;800&display=swap');
+:root{--cream:#fff8ed;--paper:#fffdf8;--pink:#ef8da0;--pink2:#d95f7a;--blue:#a9deed;--brown:#32190f;--gold:#c99a50;--muted:#826f63;--line:#eadcc9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--brown);font-family:Cairo,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.top{background:var(--brown);color:#fff4e6;text-align:center;padding:8px 12px;font-size:11px}.top b{color:var(--pink);padding:0 8px}
+header{height:82px;max-width:1180px;margin:auto;padding:0 25px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px}.brand img{width:58px;height:58px;border-radius:50%;object-fit:cover}.brand strong{display:block;font-size:15px}.brand small{font:700 9px 'DM Sans',sans-serif;letter-spacing:1.4px;color:var(--gold)}
+nav{display:flex;gap:28px;font-size:12px;color:#705c50}nav a:hover{color:var(--pink2)}.navbtn{border:1px solid var(--line);border-radius:30px;padding:11px 17px;font-size:11px;font-weight:800}
+.hero{max-width:1180px;margin:auto;padding:65px 45px 75px;min-height:550px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;position:relative;overflow:hidden}
+.eyebrow{font-size:11px;color:var(--pink2);font-weight:800;display:flex;align-items:center;gap:9px}.eyebrow:before{content:'';width:24px;height:2px;background:var(--gold)}
+h1{font-size:clamp(42px,5.5vw,68px);line-height:1.3;margin:18px 0;font-weight:900;letter-spacing:-1px}h1 em,h2 em{font-style:normal;color:var(--pink2)}
+.lead{font-size:14px;line-height:2.1;color:var(--muted);max-width:460px}.actions{display:flex;align-items:center;gap:25px;margin-top:27px;flex-wrap:wrap}
+.primary{background:var(--brown);color:white;padding:14px 23px;border-radius:30px;font-size:12px;font-weight:800;box-shadow:0 9px 22px #32190f20}.secondary{font-size:12px;font-weight:800}.secondary span{color:var(--pink2);margin-right:7px}
+.footnote{margin-top:45px;color:#9a8878;font-size:11px}.footnote b{color:var(--gold);font-size:18px;margin-left:7px}
+.art{min-height:400px;display:grid;place-items:center;position:relative}.halo{width:min(370px,78%);aspect-ratio:1;border-radius:50%;background:#dff3f8;position:absolute;box-shadow:0 0 0 15px #fff8ed,0 0 0 17px #e8c990,0 0 0 26px #fff8ed,0 0 0 28px #eadcc9}
+.logo{width:min(315px,67%);position:relative;z-index:1;border-radius:50%;box-shadow:0 24px 45px #4b29101c;transform:rotate(-3deg);transition:.35s}.logo:hover{transform:rotate(0) scale(1.035)}
+.float{position:absolute;z-index:2;background:#fff;border:1px solid #f0dfc8;border-radius:14px;padding:11px 15px;box-shadow:0 15px 40px #4b291012;font-size:11px;font-weight:800}.f1{top:35px;right:2%}.f2{bottom:35px;left:0;color:#469bb5;font-family:'DM Sans',sans-serif;letter-spacing:1px}
+.ticker{background:#f9e7e5;text-align:center;padding:14px 10px;color:#87514e;font-size:11px;letter-spacing:1px}.ticker b{font:800 10px 'DM Sans',sans-serif;color:var(--pink2);padding:0 9px}
+section.wrap{max-width:1120px;margin:auto;padding:90px 25px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:38px}h2{font-size:clamp(33px,4vw,48px);line-height:1.35;margin:12px 0 0;font-weight:900}.sectionhead p{font-size:12px;line-height:2;color:var(--muted);margin:0}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{min-width:0}.placeholder{aspect-ratio:4/4.6;border-radius:15px;background:linear-gradient(145deg,#fae8e6,#e5f4f7);border:1px solid #f1e7db;display:grid;place-items:center;position:relative;overflow:hidden}.placeholder:before{content:'♡';font-size:105px;color:#e58da0;opacity:.6}.placeholder:after{content:'YOUR TEDDY PHOTO';position:absolute;bottom:15px;font:700 8px 'DM Sans',sans-serif;letter-spacing:2px;color:#a88d80}.pinfo{padding:12px 2px;display:flex;justify-content:space-between;align-items:center}.pinfo strong{font-size:12px}.pinfo small{display:block;color:#9d8978;font-size:10px;margin-top:4px}.arrow{width:31px;height:31px;border-radius:50%;background:#f9e5e6;color:var(--pink2);display:grid;place-items:center}
+.story{background:#e9f6f8;padding:75px 25px;display:flex;align-items:center;justify-content:center;gap:85px;position:relative;overflow:hidden}.stamp{width:170px;height:170px;border:1px solid #b6dfe8;border-radius:50%;display:grid;place-content:center;text-align:center;color:#4d9db5;font:900 23px/1.15 'DM Sans',sans-serif;transform:rotate(-10deg);flex-shrink:0;outline:8px double #cbe8ee;outline-offset:5px}.storycopy{max-width:520px}.storycopy p{font-size:13px;line-height:2.1;color:var(--muted)}.signature{font:italic 13px 'DM Sans',sans-serif;color:#7897a0;margin-top:22px}.signature b{font-style:normal;color:var(--brown);margin-right:8px}
+.contact{padding:90px 25px}.contactbox{max-width:1070px;margin:auto;background:#fff2e3;border:1px solid #f0dfc8;border-radius:23px;padding:50px 60px;display:flex;justify-content:space-between;align-items:center;gap:20px;overflow:hidden}.contactbox p{font-size:13px;color:var(--muted);line-height:2;max-width:430px}.heart{width:155px;height:155px;border-radius:50%;background:#f9dfe3;display:grid;place-items:center;color:var(--pink2);font-size:82px;flex-shrink:0}
+footer{background:var(--brown);color:#fff4e6;text-align:center;padding:35px 15px 23px}footer strong{font-size:17px}footer strong span{color:var(--pink)}footer p{font-size:11px;color:#d6c4b2}footer small{font:700 8px 'DM Sans',sans-serif;letter-spacing:1.5px;color:#bda995}
+@media(max-width:760px){header{height:72px;padding:0 16px}.brand img{width:48px;height:48px}nav{gap:12px;font-size:10px}.navbtn{display:none}.hero{grid-template-columns:1fr;text-align:center;padding:45px 22px 55px;gap:0}.hero .eyebrow,.actions{justify-content:center}.lead{margin:auto}.footnote{margin-top:27px}.art{min-height:330px}.logo{width:min(275px,65%)}.float{font-size:9px;padding:9px 11px}.sectionhead{align-items:start;flex-direction:column}.products{grid-template-columns:repeat(2,1fr);gap:13px}.story{flex-direction:column;text-align:center;gap:35px}.story .eyebrow{justify-content:center}.stamp{width:140px;height:140px;font-size:19px}.contactbox{padding:35px 24px}.heart{width:105px;height:105px;font-size:55px}}
+@media(max-width:420px){nav{gap:9px;font-size:9px}.brand strong{font-size:13px}.brand small{font-size:7px}h1{font-size:41px}.art{min-height:290px}.sectionhead p br{display:none}.contactbox{align-items:flex-start}.heart{position:absolute;margin-top:150px;opacity:.3;align-self:flex-end}}
+</style>
+</head>
+<body>
+<div class="top">تفاصيل صغيرة تصنع سعادة كبيرة <b>✦</b> بنوصل البهجة لكل مكان في مصر</div>
+<header>
+  <a class="brand" href="#home"><img src="assets/logo.webp" alt="لوجو صندوق السعادة"><span><strong>صندوق السعادة</strong><small>JOY BOX · GIFTS & TOYS</small></span></a>
+  <nav><a href="#home">الرئيسية</a><a href="#collection">الدباديب</a><a href="#story">حكايتنا</a><a href="#contact">تواصل معانا</a></nav>
+  <a class="navbtn" href="#collection">اكتشف مجموعتنا ↙</a>
+</header>
+<main>
+<section class="hero" id="home">
+ <div><div class="eyebrow">هدايا مليانة حب</div><h1>مش مجرد دبدوب...<br><em>دي حكاية سعادة</em></h1><p class="lead">في صندوق السعادة، كل دبدوب معمول علشان يرسم ابتسامة ويخلّي لحظتك أحلى. اختار الدبدوب اللي يشبه إحساسك.</p><div class="actions"><a class="primary" href="#collection">شوف الدباديب　←</a><a class="secondary" href="#story">اكتشف حكايتنا <span>↙</span></a></div><div class="footnote"><b>✳</b> بنشارككم لحظاتكم الحلوة في كل محافظات مصر</div></div>
+ <div class="art"><div class="halo"></div><span class="float f1">هدية من القلب ♡</span><img class="logo" src="assets/logo.webp" alt="شعار صندوق السعادة"><span class="float f2">Made with joy ✦</span></div>
+</section>
+<div class="ticker"><b>JOY BOX</b> ✦ دباديب لكل المناسبات ✦ <b>SPREAD HAPPINESS</b> ✦ من القلب للقلب ✦</div>
+<section class="wrap" id="collection"><div class="sectionhead"><div><div class="eyebrow">اختار بهجتك</div><h2>دباديب <em>تخطف القلب</em></h2></div><p>كل دبدوب ليه طابع وشخصية...<br>شوف مجموعتنا واختار الأقرب لقلبك.</p></div>
+<div class="products">
+<article class="product"><div class="placeholder"></div><div class="pinfo"><div><strong>دبدوب مميز 01</strong><small>هدية مليانة حنان</small></div><span class="arrow">↗</span></div></article><article class="product"><div class="placeholder"></div><div class="pinfo"><div><strong>دبدوب مميز 02</strong><small>هدية مليانة حنان</small></div><span class="arrow">↗</span></div></article><article class="product"><div class="placeholder"></div><div class="pinfo"><div><strong>دبدوب مميز 03</strong><small>هدية مليانة حنان</small></div><span class="arrow">↗</span></div></article><article class="product"><div class="placeholder"></div><div class="pinfo"><div><strong>دبدوب مميز 04</strong><small>هدية مليانة حنان</small></div><span class="arrow">↗</span></div></article><article class="product"><div class="placeholder"></div><div class="pinfo"><div><strong>دبدوب مميز 05</strong><small>هدية مليانة حنان</small></div><span class="arrow">↗</span></div></article><article class="product"><div class="placeholder"></div><div class="pinfo"><div><strong>دبدوب مميز 06</strong><small>هدية مليانة حنان</small></div><span class="arrow">↗</span></div></article><article class="product"><div class="placeholder"></div><div class="pinfo"><div><strong>دبدوب مميز 07</strong><small>هدية مليانة حنان</small></div><span class="arrow">↗</span></div></article><article class="product"><div class="placeholder"></div><div class="pinfo"><div><strong>دبدوب مميز 08</strong><small>هدية مليانة حنان</small></div><span class="arrow">↗</span></div></article>
+</div>
+</section>
+<section class="story" id="story"><div class="stamp">A BOX<br>OF JOY<br><span style="color:#df7890">♡</span></div><div class="storycopy"><div class="eyebrow">حكاية صندوق السعادة</div><h2>لأن أحلى الهدايا<br><em>هي اللي بتوصل إحساس</em></h2><p>صندوق السعادة مكان لكل دبدوب ممكن يبقى ذكرى جميلة، مفاجأة لشخص بتحبه، أو سبب بسيط لابتسامة كبيرة. بنحب إن كل اختيار مننا يكون جزء من لحظة مميزة عندكم.</p><div class="signature">With love, <b>JOY BOX</b></div></div></section>
+<section class="contact" id="contact"><div class="contactbox"><div><div class="eyebrow">خلّي السعادة تبدأ</div><h2>لقيت الدبدوب<br><em>اللي عجبك؟</em></h2><p>يسعدنا نساعدك تختار هديتك. اتواصل معانا بالتليفون أو ابعتلنا رسالة على حساباتنا.</p><div class="actions" style="margin-top:22px;gap:10px"><a class="primary" href="https://wa.me/201141586595" target="_blank" rel="noopener">راسلنا على واتساب · 01141586595</a><a class="navbtn" href="https://www.instagram.com/sandoq.alsaada?jplx=eXFjczJkNTBuZWFm" target="_blank" rel="noopener">Instagram ↗</a><a class="navbtn" href="https://www.tiktok.com/@sandoq.alsaada" target="_blank" rel="noopener">TikTok ↗</a></div></div><div class="heart">♡</div></div></section>
+</main>
+<footer><strong>صندوق السعادة <span>♡</span></strong><p>كل دبدوب وراه حكاية حلوة.</p><p style="display:flex;justify-content:center;gap:20px;flex-wrap:wrap"><a href="https://www.instagram.com/sandoq.alsaada?jplx=eXFjczJkNTBuZWFm" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.tiktok.com/@sandoq.alsaada" target="_blank" rel="noopener">TikTok ↗</a><a href="https://wa.me/201141586595" target="_blank" rel="noopener">WhatsApp ↗</a></p><small>© 2026 JOY BOX · ALL RIGHTS RESERVED</small></footer>
+</body></html>
